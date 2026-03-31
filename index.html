@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>A Meow Sunday</h1>
+        <p id="story">The sun didn't just rise on Sunday; it stretched, yawned, and spilled like warm milk across the kitchen floor. For
+        Barnaby, a ginger tabby with a penchant for high-shelf exploration, this was the start of A Meow Sunday.
+        Sunday was the only day the "Tall Ones" didn't disappear behind the heavy wooden door with their clicking shoes.
+        Instead, the house hummed with the sound of a bubbling coffee pot and the crinkle of the newspaper—Barnaby’s favorite
+        thing to sit on.
+        He began his ritual with a triple-stretch: front paws out, back arched, followed by a dramatic shimmy. He trotted to the
+        bedroom, let out a polite but firm "mew" to announce that the sun was up, and leaped onto the duvet.
+        The morning was a blur of slow-motion bliss. There were extra scritches behind the ears during breakfast and a
+        delightful twenty-minute battle with a stray sunbeam in the hallway. By noon, the house fell into a deep, peaceful
+        quiet. Barnaby claimed his throne—the velvet armchair by the window—and watched the birds outside. They chirped, but he
+        didn't chatter back today. It was Sunday; even the hunt was on holiday.
+        As the light turned golden and long, Barnaby curled into a tight cinnamon roll. He felt the rhythmic breathing of the
+        house, the warmth of the rug, and the gentle pat of a human hand as they walked by. It was a day of nothingness, and for
+        a cat, nothingness was everything.
+        When the moon finally replaced the sun, Barnaby tucked his nose under his tail, already dreaming of next week’s encore.</p>
+
+        <button onclick="goDark()">Get In The Mood!</button>
+
+        <div class="textEntry">Type your name here, if you dare!
+            <input type="text" id="name">
+        </div>
+
+        <button onclick="typeAndsream()">Please,Please DON'T CLICK ME!!!!!!!!!!!!!!</button>
+        <button onclick="finishTheStory()">Tell Me What Happened!....</button>
+
+
+        <script>
+
+            function typeAndsream() {
+                var personName = document.getElementById("name").value;
+                alert("I told you not to click that!" + personName + "!!! BRUTE!!!");
+            }
+
+            function goDark() {
+                document.body.style.backgroundColor = "black";
+                document.body.style.color = "white";
+            }
+
+            function finishTheStory() {
+               document.getElementById("story").innerHTML = "I curse you for clicking that button! The story is now ruined and you will never know what happened to Barnaby on the rest of his Meow Sunday! MUAHAHAHAHAHA!!!";
+            }
+
+        </script>
+        
+    </h1>
+</body>
+</html>
